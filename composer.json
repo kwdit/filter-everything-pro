@@ -1,0 +1,16 @@
+{
+  "name": "kwdit/filter-everything-pro",
+  "description": "",
+  "keywords": ["wordpress", "plugin"],
+  "homepage": "https://github.com/kwdit/filter-everything-pro",
+  "authors": [
+    {
+      "name": "Filter Everything Pro",
+      "homepage": "https://filtereverything.pro/"
+    }
+  ],
+  "type": "wordpress-plugin",
+  "require": {
+    "php": ">=5.6"
+  }
+}
